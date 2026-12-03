@@ -41,6 +41,7 @@ func TestCatalog_BindingsReferenceCanonicalProviders(t *testing.T) {
 		providers.ProviderMeta:             {},
 		providers.ProviderWafer:            {},
 		providers.ProviderWaferAnthropic:   {},
+		providers.ProviderAIMLAPI:          {},
 		providers.ProviderAnthropicGateway: {},
 		providers.ProviderOpenAIGateway:    {},
 	}

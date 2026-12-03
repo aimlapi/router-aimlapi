@@ -57,6 +57,7 @@ func TestFamilyForKnownProviders(t *testing.T) {
 		providers.ProviderXAI:            providers.FamilyOpenAICompat,
 		providers.ProviderMeta:           providers.FamilyOpenAICompat,
 		providers.ProviderWafer:          providers.FamilyOpenAICompat,
+		providers.ProviderAIMLAPI:        providers.FamilyOpenAICompat,
 		providers.ProviderWaferAnthropic: providers.FamilyAnthropic,
 	}
 	for p, want := range cases {

@@ -43,6 +43,7 @@ var providerDisplayNames = map[string]string{
 	providers.ProviderMeta:             "Meta",
 	providers.ProviderWafer:            "Wafer",
 	providers.ProviderWaferAnthropic:   "Wafer",
+	providers.ProviderAIMLAPI:          "AI/ML API",
 }
 
 func providerDisplayNameFor(provider, baseURL string) string {

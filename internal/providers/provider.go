@@ -53,6 +53,7 @@ const (
 	ProviderXAI              = "xai"
 	ProviderMeta             = "meta"
 	ProviderWafer            = "wafer"
+	ProviderAIMLAPI          = "aimlapi"
 	ProviderWaferAnthropic   = "wafer_anthropic"
 	ProviderAnthropicGateway = "anthropic_gateway"
 	ProviderOpenAIGateway    = "openai_gateway"
@@ -81,6 +82,7 @@ var ProviderFamilies = map[string]TranslationFamily{
 	ProviderXAI:        FamilyOpenAICompat,
 	ProviderMeta:       FamilyOpenAICompat,
 	ProviderWafer:      FamilyOpenAICompat,
+	ProviderAIMLAPI:    FamilyOpenAICompat,
 
 	ProviderWaferAnthropic:   FamilyAnthropic,
 	ProviderAnthropicGateway: FamilyAnthropic,
@@ -146,6 +148,7 @@ var APIKeyEnvVars = map[string]string{
 	ProviderMeta:             "META_API_KEY",
 	ProviderWafer:            "WAFER_API_KEY",
 	ProviderWaferAnthropic:   "WAFER_API_KEY",
+	ProviderAIMLAPI:          "AIMLAPI_API_KEY",
 	ProviderAnthropicGateway: "ANTHROPIC_GATEWAY_TOKEN",
 	ProviderOpenAIGateway:    "OPENAI_GATEWAY_TOKEN",
 }
@@ -180,6 +183,7 @@ var CacheTTL = map[string]time.Duration{
 	ProviderMeta:             5 * time.Minute,
 	ProviderWafer:            5 * time.Minute,
 	ProviderWaferAnthropic:   5 * time.Minute,
+	ProviderAIMLAPI:          5 * time.Minute,
 	ProviderAnthropicGateway: 5 * time.Minute,
 	ProviderOpenAIGateway:    5 * time.Minute,
 }
